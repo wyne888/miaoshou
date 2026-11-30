@@ -3,7 +3,7 @@
 ```text
 ┌────┐
 │ ~~ │   纯本地离线 · 拍纸手写自动排版工具
-│ ~/ │   在线网页工作台 · Android 离线 App
+│ ~/ │   在线网页版 · Android 离线 App
 └────┘
 ```
 
@@ -15,8 +15,7 @@
 
 | 平台 | 入口 / 下载 | 说明 |
 | :--- | :--- | :--- |
-| **桌面网页版** | [立即打开在线工作台](https://handwriting-studio.1836340431.workers.dev/) | 免安装，浏览器本地推理（所有图片与文本均不上传服务器） |
-| **手机网页 Demo** | [打开手机端体验版](https://handwriting-studio.1836340431.workers.dev/demo/mobile.html) | 移动端交互原型，支持手机浏览器直接使用 |
+| **在线网页版** | [立即打开在线工作台](https://handwriting-studio.1836340431.workers.dev/) | 免安装，浏览器本地推理（所有图片与文本均不上传服务器） |
 | **Android App** | [HandwritingStudio-v1.0.0.apk](https://github.com/wyne888/handwriting-studio/releases/latest/download/HandwritingStudio-v1.0.0.apk) | Android 8.0+，内置全部离线模型、手写字体与纸张，装完断网可用 |
 
 - **查看全部历史版本**：[Releases 发布页](https://github.com/wyne888/handwriting-studio/releases)
