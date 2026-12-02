@@ -128,6 +128,31 @@
 
 ---
 
+## 贡献者 / Contributors
+
+本项目由以下创作者共同打造：
+
+<table>
+  <tr>
+    <td align="center" width="140">
+      <a href="https://github.com/wyne888">
+        <img src="https://avatars.githubusercontent.com/u/214580691?v=4" width="64" height="64" alt="wyne888" /><br/>
+        <sub><b>TAMATO_X (@wyne888)</b></sub>
+      </a><br/>
+      <sub>产品创意 · 设计与主导</sub>
+    </td>
+    <td align="center" width="140">
+      <a href="https://github.com/gemini-code-assist">
+        <img src="https://avatars.githubusercontent.com/u/200291788?v=4" width="64" height="64" alt="Gemini" /><br/>
+        <sub><b>Gemini</b></sub>
+      </a><br/>
+      <sub>AI 协同架构 · 编码与视觉</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 反馈与建议
 
 使用过程中如遇到机型适配问题、渲染异常或有新功能想法，欢迎随时提交 **[GitHub Issue](https://github.com/wyne888/miaoshou/issues)** 反馈。
