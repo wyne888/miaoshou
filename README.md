@@ -12,7 +12,7 @@
 **宛如亲笔，告别手抄 — 100% 本地离线拟真手写工具**
 
 [![在线网页版](https://img.shields.io/badge/Web-立即打开在线工作台-18181b?style=for-the-badge&logo=cloudflare&logoColor=white)](https://miaoshou.1836340431.workers.dev/)
-[![Android APK](https://img.shields.io/badge/Android-下载_v1.0.1_APK-2e7d32?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wyne888/miaoshou/releases/latest/download/Miaoshou-v1.0.1.apk)
+[![Android APK](https://img.shields.io/badge/Android-下载_v1.0.2_APK-2e7d32?style=for-the-badge&logo=android&logoColor=white)](https://github.com/wyne888/miaoshou/releases/latest/download/Miaoshou-v1.0.2.apk)
 [![100% 离线](https://img.shields.io/badge/100%25_本地离线-隐私零上传-6b5b7b?style=for-the-badge)](#隐私与离线说明)
 
 <br/>
@@ -30,7 +30,7 @@
 | 平台 | 入口 / 安装包 | 特点与适用场景 |
 | :--- | :--- | :--- |
 | **在线网页版** | **[打开妙手网页工作台 →](https://miaoshou.1836340431.workers.dev/)** | 电脑 / 平板浏览器打开即用，免安装；本地 WASM 推理，照片与正文不上传任何服务器 |
-| **Android 离线 App** | **[下载 Miaoshou-v1.0.1.apk →](https://github.com/wyne888/miaoshou/releases/latest/download/Miaoshou-v1.0.1.apk)** | Android 8.0+；内置完整离线 AI 模型、7 款精选手写字体与 8 张示例纸张，**装完断网可用** |
+| **Android 离线 App** | **[下载 Miaoshou-v1.0.2.apk →](https://github.com/wyne888/miaoshou/releases/latest/download/Miaoshou-v1.0.2.apk)** | Android 8.0+；内置完整离线 AI 模型、7 款精选手写字体与 8 张示例纸张，**装完断网可用** |
 | **历史版本** | **[查看全部 Releases →](https://github.com/wyne888/miaoshou/releases)** | 获取各版本更新日志与历史安装包 |
 
 ---
@@ -103,7 +103,7 @@
 
 ### 方式二：Android 离线 App（推荐手机随拍随写）
 
-1. **下载安装包**：点击下载最新 **[Miaoshou-v1.0.1.apk](https://github.com/wyne888/miaoshou/releases/latest/download/Miaoshou-v1.0.1.apk)**。
+1. **下载安装包**：点击下载最新 **[Miaoshou-v1.0.2.apk](https://github.com/wyne888/miaoshou/releases/latest/download/Miaoshou-v1.0.2.apk)**。
 2. **允许安装**：下载完成后点击 APK 安装；如系统提示“未知来源应用”，在系统弹窗中允许当前浏览器或文件管理器安装即可。
 3. **三步成稿**：
    - 打开「妙手」，点击 **「拍照开写」** 直达系统相机拍一张纸，或选择 **「相册选图 / 导入 PDF / 内置纸样」**。
